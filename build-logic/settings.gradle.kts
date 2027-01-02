@@ -9,7 +9,7 @@ dependencyResolutionManagement {
 }
 
 plugins {
-	id("dev.panuszewski.typesafe-conventions") version "0.12.2"
+	id("dev.panuszewski.typesafe-conventions") version "0.12.3"
 }
 
 rootProject.name = "build-logic"
